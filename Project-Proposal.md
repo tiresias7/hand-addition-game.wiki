@@ -4,6 +4,20 @@
 
 The Hand Addition Game is a popular childhood mathematical game. This project aims to create an interactive website where users can play the game and test different strategies.
 
+## Development Motivations
+1. **Learning New Technologies and Tech Stack:** Continuously expand knowledge on cutting-edge technologies and familiarize with the latest tech stack to stay current in the field.
+2. **Application Development Learning:** Apply skills from CS346 - Application Development course to experience full application development.
+3. **Architectural Skills Practice:** Develop and enhance software architectural capabilities for future career prospects.
+4. **Portability:** Focus on a web app for ease of access without prior downloads, aiming for broad accessibility.
+5. **Personal Interest:** Revive and share a childhood game, exploring its strategies and mechanics.
+
+## Primary Objectives
+1. **Game Concept:** Create **Hand Addition Game**, a small, intuitive game with a focus on user interaction.
+2. **User Experience:** Prioritize intuitive gameplay with responsive design, especially for mobile users.
+3. **Core Gameplay:**
+   - User vs. Bot interaction as the main feature.
+   - Additional features: User accounts, Player vs. Player battles, room creation for matchups, leaderboards, and user-uploaded Bots.
+
 ## Project Stages
 
 ### Stage 1: Basic Frontend Game Interface
@@ -55,7 +69,7 @@ The Hand Addition Game is a popular childhood mathematical game. This project ai
   - **Difficulty Levels**: Offer various difficulty levels, possibly by adjusting AI strategy complexity or game rule modifications.
 - **Focus**: Increase game replayability and cater to a wider range of player preferences.
 
-## Technology Stack
+## Technology Stack (Under Discussion)
 
 - Frontend: HTML/CSS/JavaScript for creating the user interface and handling interactions.
 - Backend (Optional): Server-side logic for game strategy verification, possibly using Node.js or other suitable technologies.
